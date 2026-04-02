@@ -1,0 +1,885 @@
+{
+  "brand": "Passive Clone Systems",
+  "community": "Passive Clone Systems",
+  "founder": "Gloria",
+  "mission": "Teaching small business owners to automate, create, and earn with AI",
+  "content_pillars": [
+    "Why AI Agents",
+    "What is Claude",
+    "Cowork Deep Dive",
+    "Claude Code Explained",
+    "Real Business Transformations",
+    "Getting Started with AI",
+    "Community & Offer"
+  ],
+  "rotating_topics": [
+    {
+      "day": 1,
+      "pillar": "Why AI Agents",
+      "title": "You're Working 70 Hours a Week. Your Clone Can Work 168.",
+      "hook": "What if your business ran while you slept?",
+      "key_points": [
+        "AI agents work 24/7 \u2014 no breaks, no sick days, no overtime pay",
+        "They handle emails, follow-ups, scheduling, and customer questions",
+        "Small businesses using AI agents save 15\u201320 hours per week on average",
+        "You stay in the visionary seat \u2014 your AI handles the repetitive work"
+      ],
+      "cta": "Follow to learn how to build your first AI agent",
+      "type": "carousel",
+      "slides": 6,
+      "hashtags": [
+        "#AIAgents",
+        "#SmallBusiness",
+        "#BusinessAutomation",
+        "#AIForBusiness",
+        "#PassiveCloneSystems",
+        "#WorkSmarter",
+        "#AITools",
+        "#OnlineBusiness",
+        "#EntrepreneurLife",
+        "#BusinessOwner",
+        "#Automation"
+      ]
+    },
+    {
+      "day": 2,
+      "pillar": "What is Claude",
+      "title": "Claude Is Not Just a Chatbot. It's Your Business Brain.",
+      "hook": "Most people are using AI completely wrong.",
+      "key_points": [
+        "Claude is an AI assistant made by Anthropic \u2014 one of the most advanced in the world",
+        "Unlike ChatGPT, Claude specializes in deep thinking, writing, and complex reasoning",
+        "It can read your documents, analyze your business, and write entire workflows for you",
+        "Thousands of small business owners are replacing $5,000/month contractors with Claude"
+      ],
+      "cta": "Save this post \u2014 you'll want to share it",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#Claude",
+        "#AnthropicAI",
+        "#AITools",
+        "#SmallBusinessTips",
+        "#AIForBeginners",
+        "#PassiveCloneSystems",
+        "#BusinessGrowth",
+        "#AIAssistant",
+        "#WorkFromHome",
+        "#LearnAI",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 3,
+      "pillar": "Real Business Transformations",
+      "title": "She Was Answering 200 Emails a Day. Now It's Zero.",
+      "hook": "This is what AI automation actually looks like in real life.",
+      "key_points": [
+        "Maria ran a salon and spent 3 hours daily answering booking emails",
+        "We set up an AI agent that reads, responds, and books appointments automatically",
+        "Week one: 0 manual emails answered. Revenue stayed the same.",
+        "That 3 hours? She now spends it on clients who pay 3x more"
+      ],
+      "cta": "Drop 'SALON' in comments \u2014 I'll show you the exact setup",
+      "type": "carousel",
+      "slides": 6,
+      "hashtags": [
+        "#AITransformation",
+        "#SmallBusinessWins",
+        "#Automation",
+        "#SalonBusiness",
+        "#AIAgents",
+        "#TimeIsMoneyHoney",
+        "#PassiveCloneSystems",
+        "#BusinessOwner",
+        "#WorkSmart",
+        "#WomenInBusiness",
+        "#EntrepreneurMindset"
+      ]
+    },
+    {
+      "day": 4,
+      "pillar": "Cowork Deep Dive",
+      "title": "Cowork: The AI Tool That Actually Understands Your Business",
+      "hook": "This tool just changed everything for small business owners.",
+      "key_points": [
+        "Cowork is Claude's desktop app \u2014 it sits on your computer and works WITH your files",
+        "You can give it your proposals, client emails, spreadsheets \u2014 and it understands all of it",
+        "It can read your Google Drive, manage your tasks, and run automations in the background",
+        "Think of it as hiring a genius assistant who never needs training twice"
+      ],
+      "cta": "Link in bio to try it free",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#Cowork",
+        "#ClaudeAI",
+        "#AITools",
+        "#SmallBusiness",
+        "#Productivity",
+        "#BusinessAutomation",
+        "#PassiveCloneSystems",
+        "#AIForBeginners",
+        "#WorkSmarter",
+        "#TechTools",
+        "#Entrepreneur",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 5,
+      "pillar": "Why AI Agents",
+      "title": "5 Tasks Your Business Does Every Day That AI Can Do Instead",
+      "hook": "Stop doing these 5 things manually. Seriously.",
+      "key_points": [
+        "01 \u2014 Answering FAQs: AI handles this in seconds, 24/7",
+        "02 \u2014 Writing proposals & quotes: Claude drafts them from your templates",
+        "03 \u2014 Social media posting: AI creates AND schedules your content",
+        "04 \u2014 Lead follow-up emails: AI sends personalized follow-ups automatically",
+        "05 \u2014 Appointment reminders: AI texts and emails your clients for you"
+      ],
+      "cta": "Which one would save you the most time? Comment below \ud83d\udc47",
+      "type": "carousel",
+      "slides": 7,
+      "hashtags": [
+        "#AIAutomation",
+        "#SmallBusinessTips",
+        "#TimeManagement",
+        "#BusinessHacks",
+        "#AIAgents",
+        "#PassiveCloneSystems",
+        "#Entrepreneur",
+        "#WorkSmart",
+        "#BusinessOwner",
+        "#AITools",
+        "#Productivity",
+        "#OnlineBusiness"
+      ]
+    },
+    {
+      "day": 6,
+      "pillar": "Claude Code Explained",
+      "title": "Claude Code: Your Business Just Got a Software Engineer",
+      "hook": "You don't need to know how to code. You just need Claude Code.",
+      "key_points": [
+        "Claude Code is an AI that writes, tests, and fixes code \u2014 in minutes",
+        "No technical background needed \u2014 you describe what you want in plain English",
+        "Business owners are using it to build custom booking systems, invoicing tools, and client portals",
+        "What used to cost $10,000 to build now costs the price of your coffee subscription"
+      ],
+      "cta": "Follow for daily AI tips that actually make you money",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#ClaudeCode",
+        "#NoCode",
+        "#AIForBusiness",
+        "#TechForNonTechies",
+        "#SmallBusiness",
+        "#PassiveCloneSystems",
+        "#BusinessAutomation",
+        "#AITools",
+        "#Entrepreneur",
+        "#StartupLife",
+        "#WebDevelopment",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 7,
+      "pillar": "Passive Clone Systems Services",
+      "title": "What Passive Clone Systems Builds for Your Business",
+      "hook": "What if your business had a full AI team \u2014 and you paid less than one employee?",
+      "key_points": [
+        "AI Receptionists \u2014 answer calls, respond to inquiries, book appointments 24/7",
+        "Automation Workflows \u2014 eliminate the repetitive tasks eating your day",
+        "Claude-Powered Agents \u2014 smart AI that reads, thinks, and acts on your behalf",
+        "Custom Integrations \u2014 we connect your tools so everything runs together seamlessly"
+      ],
+      "cta": "Book a free AI audit \u2014 passiveclonesystems@gmail.com",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#PassiveCloneSystems",
+        "#AIReceptionist",
+        "#AIAgents",
+        "#BusinessAutomation",
+        "#ClaudeAI",
+        "#Cowork",
+        "#SmallBusiness",
+        "#AIWorkflows",
+        "#Automation",
+        "#aiwithgloria",
+        "#AIConsultant",
+        "#BuildWithAI"
+      ]
+    },
+    {
+      "day": 8,
+      "pillar": "Why AI Agents",
+      "title": "Your Competitor Is Already Using AI. Are You?",
+      "hook": "This is not a trend. This is the new operating system for business.",
+      "key_points": [
+        "65% of small businesses that adopted AI automation saw revenue increase in 12 months",
+        "AI-powered businesses respond to leads 5x faster \u2014 speed = sales",
+        "Your competition is cutting costs AND improving quality at the same time",
+        "The businesses that figure this out NOW will dominate their market in 3 years"
+      ],
+      "cta": "Don't wait \u2014 the window to get ahead is RIGHT NOW",
+      "type": "reel",
+      "duration_seconds": 30,
+      "hashtags": [
+        "#AIBusiness",
+        "#SmallBusinessGrowth",
+        "#FutureOfWork",
+        "#BusinessStrategy",
+        "#AIRevolution",
+        "#PassiveCloneSystems",
+        "#Entrepreneur",
+        "#BusinessMindset",
+        "#AITools",
+        "#CompetitiveAdvantage",
+        "#GrowYourBusiness",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 9,
+      "pillar": "Getting Started with AI",
+      "title": "Never Used AI for Business? Start Here.",
+      "hook": "You are one prompt away from changing everything.",
+      "key_points": [
+        "Step 1 \u2014 Go to claude.ai and make a free account (takes 2 minutes)",
+        "Step 2 \u2014 Describe your biggest business headache in plain English",
+        "Step 3 \u2014 Watch Claude solve it, draft it, or automate it in seconds",
+        "Step 4 \u2014 Come back here \u2014 I'll teach you to go 10x deeper every week"
+      ],
+      "cta": "Drop 'READY' in comments and I'll send you my beginner AI starter guide",
+      "type": "carousel",
+      "slides": 6,
+      "hashtags": [
+        "#AIForBeginners",
+        "#LearnAI",
+        "#StartHere",
+        "#SmallBusiness",
+        "#Claude",
+        "#AITools",
+        "#PassiveCloneSystems",
+        "#Beginner",
+        "#BusinessTips",
+        "#GrowthMindset",
+        "#TechForEveryone",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 10,
+      "pillar": "What is Claude",
+      "title": "Claude Just Read My 40-Page Client Proposal in 10 Seconds",
+      "hook": "The thing that used to take me 2 hours now takes me 10 seconds.",
+      "key_points": [
+        "Claude can read and analyze entire documents \u2014 proposals, contracts, emails, reports",
+        "It finds patterns, flags issues, and summarizes key points instantly",
+        "I uploaded a 40-page proposal and asked Claude to find the 3 biggest risks \u2014 it nailed it",
+        "Business owners are using this to review contracts, analyze invoices, and prep for meetings"
+      ],
+      "cta": "What document in your business takes the most time to read? Tell me below \ud83d\udc47",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#Claude",
+        "#AIProductivity",
+        "#BusinessHack",
+        "#SmallBusiness",
+        "#DocumentAI",
+        "#WorkSmarter",
+        "#PassiveCloneSystems",
+        "#AIForBusiness",
+        "#TimeHack",
+        "#BusinessOwner",
+        "#AITools",
+        "#GameChanger",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 11,
+      "pillar": "Real Business Transformations",
+      "title": "How a Cleaning Business Went From Chaos to $10K Months With AI",
+      "hook": "No fancy tech background. Just one brave decision.",
+      "key_points": [
+        "James ran a 3-person cleaning business and was drowning in texts and calls",
+        "He set up an AI agent that handles all booking, confirmations, and reminders",
+        "His response time went from 4 hours to 4 minutes",
+        "He used the extra time to land 6 new commercial accounts \u2014 revenue doubled"
+      ],
+      "cta": "This could be YOUR story. Link in bio to learn how.",
+      "type": "reel",
+      "duration_seconds": 30,
+      "hashtags": [
+        "#CleaningBusiness",
+        "#SmallBusinessWins",
+        "#AITransformation",
+        "#BusinessAutomation",
+        "#AIAgents",
+        "#PassiveCloneSystems",
+        "#Entrepreneur",
+        "#SuccessStory",
+        "#BusinessGrowth",
+        "#AITools",
+        "#WorkSmart"
+      ]
+    },
+    {
+      "day": 12,
+      "pillar": "Cowork Deep Dive",
+      "title": "How I Use Cowork to Run My Business From My Phone",
+      "hook": "I manage my entire business in 30 minutes a day. Here's how.",
+      "key_points": [
+        "Cowork connects to my Google Drive, email, and calendar automatically",
+        "Every morning I ask it: 'What are my 3 priorities today?' \u2014 it reads my files and tells me",
+        "It drafts client emails, builds proposals, and manages my task list",
+        "I review, approve, and move on \u2014 my entire workflow takes less than an hour"
+      ],
+      "cta": "Save this \u2014 you'll want to come back to it",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#Cowork",
+        "#ClaudeAI",
+        "#ProductivityHack",
+        "#WorkFromAnywhere",
+        "#BusinessAutomation",
+        "#PassiveCloneSystems",
+        "#SmallBusiness",
+        "#MorningRoutine",
+        "#AIAssistant",
+        "#TimeManagement",
+        "#Entrepreneur",
+        "#BusinessTips",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 13,
+      "pillar": "Why AI Agents",
+      "title": "What Is an AI Agent? (Explained in Plain English)",
+      "hook": "An AI agent is like hiring your most reliable employee \u2014 except it costs $20/month.",
+      "key_points": [
+        "A regular AI answers your questions. An AI AGENT takes actions.",
+        "It can browse the web, read files, send emails, and make decisions on your behalf",
+        "You set the goal ('follow up with all leads from this week') \u2014 the agent handles the rest",
+        "No code. No technical skills. Just clear instructions in plain English."
+      ],
+      "cta": "Follow for daily AI education \u2014 no jargon, just results",
+      "type": "carousel",
+      "slides": 6,
+      "hashtags": [
+        "#AIAgents",
+        "#WhatIsAI",
+        "#AIForBeginners",
+        "#SmallBusiness",
+        "#ExplainedSimply",
+        "#PassiveCloneSystems",
+        "#AIEducation",
+        "#LearnAI",
+        "#BusinessTools",
+        "#TechForEveryone",
+        "#Automation"
+      ]
+    },
+    {
+      "day": 14,
+      "pillar": "Community & Offer",
+      "title": "You Don't Need to Be a Tech Person to Use AI",
+      "hook": "If you can send a text message, you can use AI to transform your business.",
+      "key_points": [
+        "The biggest lie in the tech world: 'AI is only for coders and engineers'",
+        "The truth: AI was built to communicate in plain human language \u2014 YOUR language",
+        "In Passive Clone Systems, our clients come to us with no automation and leave with a fully running AI system",
+        "You were made for this era. The tools finally caught up to your vision."
+      ],
+      "cta": "Email passiveclonesystems@gmail.com \u2014 we'll show you exactly where to start",
+      "type": "reel",
+      "duration_seconds": 30,
+      "hashtags": [
+        "#YouGotThis",
+        "#AIForEveryone",
+        "#BeginnerFriendly",
+        "#SmallBusiness",
+        "#PassiveCloneSystems",
+        "#LearningAI",
+        "#WomenInBusiness",
+        "#Empowerment",
+        "#GodIsGood",
+        "#AITools",
+        "#JoinUs",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 15,
+      "pillar": "Claude Code Explained",
+      "title": "3 Things Claude Code Built for My Business in One Week",
+      "hook": "I have zero coding skills. Claude Code doesn't care.",
+      "key_points": [
+        "01 \u2014 A custom client intake form that auto-saves to my Google Sheet",
+        "02 \u2014 An invoice generator that pulls from my price list and emails the client automatically",
+        "03 \u2014 A daily report that summarizes my business activity and emails it to me each morning"
+      ],
+      "cta": "Drop 'BUILD' in comments \u2014 I'll show you how to get started",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#ClaudeCode",
+        "#AIBuilds",
+        "#NoCodeBusiness",
+        "#SmallBusinessTech",
+        "#Automation",
+        "#PassiveCloneSystems",
+        "#AIForBeginners",
+        "#BuildWithAI",
+        "#BusinessTools",
+        "#Entrepreneur",
+        "#WorkSmart",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 16,
+      "pillar": "Why AI Agents",
+      "title": "Your Business's #1 Problem Isn't Money. It's Time.",
+      "hook": "Every business owner I talk to says the same thing: I don't have enough time.",
+      "key_points": [
+        "The average small business owner works 52 hours a week \u2014 37% more than employees",
+        "Most of those hours are on tasks that don't grow the business",
+        "AI agents reclaim those hours \u2014 giving you back 10-20 hours per week",
+        "When you get your time back, you get your LIFE back. That's the real ROI."
+      ],
+      "cta": "What would you do with 10 extra hours a week? Comment below \ud83d\udc9c",
+      "type": "carousel",
+      "slides": 6,
+      "hashtags": [
+        "#TimeIsMoneyHoney",
+        "#WorkLifeBalance",
+        "#AIAgents",
+        "#SmallBusinessOwner",
+        "#TimeManagement",
+        "#PassiveCloneSystems",
+        "#Entrepreneur",
+        "#BusinessFreedom",
+        "#AIAutomation",
+        "#Reclaim",
+        "#WomenInBusiness",
+        "#FaithAndBusiness"
+      ]
+    },
+    {
+      "day": 17,
+      "pillar": "Getting Started with AI",
+      "title": "The 3 Best Free AI Tools for Small Business Owners Right Now",
+      "hook": "You don't have to spend a dollar to start your AI journey.",
+      "key_points": [
+        "01 \u2014 Claude.ai (Free) \u2014 Best for writing, analysis, strategy, and document reading",
+        "02 \u2014 Canva AI (Free) \u2014 Best for creating stunning social media graphics and videos",
+        "03 \u2014 Cowork (Free trial) \u2014 Best for automating your daily workflow from your desktop"
+      ],
+      "cta": "Bookmark this post \u2014 send it to a business owner who needs this",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#FreeAITools",
+        "#SmallBusinessTips",
+        "#AIForBeginners",
+        "#FreeTools",
+        "#BusinessOnABudget",
+        "#PassiveCloneSystems",
+        "#LearnAI",
+        "#Claude",
+        "#CanvaAI",
+        "#Cowork",
+        "#Entrepreneur",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 18,
+      "pillar": "What is Claude",
+      "title": "I Asked Claude to Be My Business Coach. Here's What It Said.",
+      "hook": "What if you had a $500/hour business coach in your pocket for free?",
+      "key_points": [
+        "I described my business, my goals, and my biggest struggles to Claude",
+        "It gave me a 90-day growth plan, identified 3 revenue leaks, and rewrote my pricing strategy",
+        "It then drafted the client emails, sales scripts, and social media content to execute the plan",
+        "I paid $0. It delivered more clarity than most paid consultants I've hired."
+      ],
+      "cta": "Try it tonight \u2014 go to claude.ai and describe your business to it",
+      "type": "reel",
+      "duration_seconds": 30,
+      "hashtags": [
+        "#ClaudeAI",
+        "#BusinessCoach",
+        "#AIConsultant",
+        "#SmallBusiness",
+        "#GrowthStrategy",
+        "#PassiveCloneSystems",
+        "#Entrepreneur",
+        "#BusinessTips",
+        "#AIForBusiness",
+        "#FreeCoach",
+        "#WorkSmarter",
+        "#GameChanger",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 19,
+      "pillar": "Real Business Transformations",
+      "title": "The Hair Stylist Who Built a $3K/Month Digital Business With AI",
+      "hook": "She was doing hair 6 days a week. Now she earns money in her sleep.",
+      "key_points": [
+        "Tanya had 10 years of hair care knowledge but no way to monetize it online",
+        "Using Claude and Cowork, she turned her expertise into digital guides and an online course",
+        "Within 60 days she had her first $3,000 digital income month \u2014 while still doing hair",
+        "AI didn't replace her job. It multiplied her income."
+      ],
+      "cta": "Want this for your business? DM me or email passiveclonesystems@gmail.com",
+      "type": "carousel",
+      "slides": 6,
+      "hashtags": [
+        "#HairStylist",
+        "#DigitalIncome",
+        "#PassiveIncome",
+        "#AITransformation",
+        "#SmallBusinessWins",
+        "#PassiveCloneSystems",
+        "#BlackWomenInBusiness",
+        "#WomenEntrepreneurs",
+        "#OnlineCourse",
+        "#AITools",
+        "#DigitalProducts",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 20,
+      "pillar": "Cowork Deep Dive",
+      "title": "5 Ways Cowork Can Replace a Virtual Assistant",
+      "hook": "VA's cost $1,500\u2013$3,000/month. Cowork costs $20.",
+      "key_points": [
+        "01 \u2014 Email management: Cowork reads, sorts, and drafts replies to your inbox",
+        "02 \u2014 Research: Ask it to find anything \u2014 competitors, pricing, suppliers \u2014 and it delivers",
+        "03 \u2014 Meeting prep: It reads your calendar, briefing notes, and prep materials and tells you exactly what you need to know",
+        "04 \u2014 Document creation: Proposals, contracts, SOPs \u2014 done in minutes",
+        "05 \u2014 File organization: It works with your Google Drive and keeps everything structured"
+      ],
+      "cta": "Drop 'VA' in comments \u2014 I'll show you how to set yours up today",
+      "type": "carousel",
+      "slides": 7,
+      "hashtags": [
+        "#VirtualAssistant",
+        "#Cowork",
+        "#AIAssistant",
+        "#SmallBusiness",
+        "#SaveMoney",
+        "#PassiveCloneSystems",
+        "#ProductivityTools",
+        "#BusinessHack",
+        "#AITools",
+        "#Entrepreneur",
+        "#WorkSmart",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 21,
+      "pillar": "Community & Offer",
+      "title": "Sunday Check-In: What Are You Building This Week?",
+      "hook": "Every empire started with a Sunday decision to get up and go.",
+      "key_points": [
+        "This week I'm creating [X] \u2014 what about you?",
+        "In Passive Clone Systems, we check in every Sunday with our weekly goals",
+        "Accountability + AI tools = unstoppable combination",
+        "God didn't give you this vision to let it sit in a notebook. Let's BUILD."
+      ],
+      "cta": "Drop your #1 goal for the week below \ud83d\udc47 I read every single one.",
+      "type": "reel",
+      "duration_seconds": 30,
+      "hashtags": [
+        "#SundayMotivation",
+        "#GoalSetting",
+        "#Accountability",
+        "#SmallBusiness",
+        "#PassiveCloneSystems",
+        "#Faith",
+        "#BuildWithAI",
+        "#Entrepreneur",
+        "#MondayMindset",
+        "#YouGotThis",
+        "#GodIsAble",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 22,
+      "pillar": "Why AI Agents",
+      "title": "If Your Business Can't Run Without You, You Don't Own a Business",
+      "hook": "You own a job. Here's how to change that.",
+      "key_points": [
+        "The goal isn't to work harder \u2014 it's to build systems that work for you",
+        "AI agents are the fastest way to move from operator to owner",
+        "When your AI handles intake, follow-up, content, and scheduling \u2014 you're free",
+        "Freedom isn't given. It's automated."
+      ],
+      "cta": "Follow for your daily AI blueprint to business freedom",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#BusinessFreedom",
+        "#AIAgents",
+        "#SystemizeYourBusiness",
+        "#Entrepreneur",
+        "#PassiveIncome",
+        "#PassiveCloneSystems",
+        "#BusinessOwner",
+        "#Automation",
+        "#WorkSmart",
+        "#AIForBusiness",
+        "#EntrepreneurMindset"
+      ]
+    },
+    {
+      "day": 23,
+      "pillar": "Claude Code Explained",
+      "title": "Non-Technical Business Owner Builds a Client Portal in 2 Hours",
+      "hook": "No developer. No budget. Just Claude Code and a clear vision.",
+      "key_points": [
+        "She described what she needed in plain English: 'a page where clients log in and see their project updates'",
+        "Claude Code wrote the entire thing \u2014 login system, progress tracker, file uploads",
+        "Two hours from idea to working product. Zero dollars in development costs.",
+        "She now charges clients $100/month for portal access. That's passive income."
+      ],
+      "cta": "We build custom AI systems for businesses like yours \u2014 DM to get started",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#ClaudeCode",
+        "#BuildWithAI",
+        "#ClientPortal",
+        "#NoCode",
+        "#SmallBusiness",
+        "#PassiveCloneSystems",
+        "#AIBuilds",
+        "#EntrepreneurWins",
+        "#PassiveIncome",
+        "#BusinessTech",
+        "#AIForBeginners",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 24,
+      "pillar": "Getting Started with AI",
+      "title": "The ONE Prompt That Will Change How You Run Your Business",
+      "hook": "Copy this exact prompt into Claude tonight.",
+      "key_points": [
+        "Here's the prompt: 'I run a [type of business]. My biggest time-wasters are [X, Y, Z]. What are the top 3 AI automations I should set up first, and give me step-by-step instructions for each one?'",
+        "Replace the brackets with your details \u2014 and get a custom AI action plan",
+        "This one prompt has given hundreds of business owners their roadmap",
+        "The answer will shock you with how specific and actionable it is"
+      ],
+      "cta": "Try it and come back and tell me what it said! \ud83d\udd25",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#AIPrompt",
+        "#PromptEngineering",
+        "#Claude",
+        "#AIForBusiness",
+        "#BusinessHack",
+        "#PassiveCloneSystems",
+        "#CopyThis",
+        "#SmallBusiness",
+        "#AITools",
+        "#Entrepreneur",
+        "#LearnAI",
+        "#GameChanger",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 25,
+      "pillar": "What is Claude",
+      "title": "Claude Can Write Your Entire Month of Content in 30 Minutes",
+      "hook": "One month of captions, carousels, and reels \u2014 before your coffee gets cold.",
+      "key_points": [
+        "Tell Claude your brand voice, your audience, and your monthly topics",
+        "It writes 30 captions, 10 carousel scripts, and 5 reel hooks \u2014 fully branded",
+        "Then it schedules and formats everything for each platform",
+        "Your content strategy used to take 10 hours. Now it takes 30 minutes."
+      ],
+      "cta": "Follow and I'll show you exactly how I do this every month",
+      "type": "reel",
+      "duration_seconds": 30,
+      "hashtags": [
+        "#ContentCreation",
+        "#SocialMediaStrategy",
+        "#Claude",
+        "#AIContentCreator",
+        "#ContentCalendar",
+        "#PassiveCloneSystems",
+        "#InstagramGrowth",
+        "#ContentMarketing",
+        "#AITools",
+        "#SmallBusiness",
+        "#CreatorTips",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 26,
+      "pillar": "Real Business Transformations",
+      "title": "The Restaurant Owner Who Never Has to Post on Social Media Again",
+      "hook": "His Instagram posts itself. Seriously.",
+      "key_points": [
+        "Marcus runs a Caribbean restaurant and hated social media \u2014 but knew he needed it",
+        "We built him an AI system that creates, designs, and posts 3x per week automatically",
+        "Daily specials, event announcements, and customer spotlights \u2014 all automated",
+        "His Instagram following tripled in 90 days. He touched it zero times."
+      ],
+      "cta": "I can set this up for YOUR business. DM me 'AUTO' and let's talk.",
+      "type": "carousel",
+      "slides": 6,
+      "hashtags": [
+        "#RestaurantMarketing",
+        "#SocialMediaAutomation",
+        "#AIMarketing",
+        "#SmallBusiness",
+        "#PassiveCloneSystems",
+        "#InstagramAutomation",
+        "#BusinessOwner",
+        "#AITransformation",
+        "#ContentAutomation",
+        "#Caribbean",
+        "#WorkSmart",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 27,
+      "pillar": "Cowork Deep Dive",
+      "title": "Cowork vs ChatGPT: Which One Should Small Business Owners Use?",
+      "hook": "They're not the same thing. Here's the honest breakdown.",
+      "key_points": [
+        "ChatGPT: Great for quick answers and general writing. Lives in a browser tab.",
+        "Cowork: Lives on your desktop, connects to your files, runs automated tasks in the background",
+        "For one-time questions: ChatGPT works fine",
+        "For actually running your business: Cowork is in a different league"
+      ],
+      "cta": "Try Cowork free \u2014 link in bio \ud83d\udc47",
+      "type": "carousel",
+      "slides": 6,
+      "hashtags": [
+        "#CoworkVsChatGPT",
+        "#Cowork",
+        "#ChatGPT",
+        "#AIComparison",
+        "#SmallBusiness",
+        "#PassiveCloneSystems",
+        "#WhichAIIsRight",
+        "#AIForBusiness",
+        "#Tools",
+        "#Entrepreneur",
+        "#AITools",
+        "#HonestReview",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 28,
+      "pillar": "Why AI Agents",
+      "title": "AI Agents Are Not the Future. They're the Present.",
+      "hook": "The businesses using AI agents right now are already years ahead.",
+      "key_points": [
+        "While you're still doing it manually, your competitor's agent already followed up with that lead",
+        "While you're still drafting that email, their agent already sent the proposal",
+        "The gap between AI-enabled businesses and traditional ones is widening every day",
+        "You don't have to be first \u2014 but you absolutely cannot afford to be last"
+      ],
+      "cta": "Today is the day. Don't scroll past this. Start now. \ud83d\udc47",
+      "type": "reel",
+      "duration_seconds": 30,
+      "hashtags": [
+        "#AIAgents",
+        "#FutureOfBusiness",
+        "#NowIsTheTime",
+        "#SmallBusiness",
+        "#AIRevolution",
+        "#PassiveCloneSystems",
+        "#Entrepreneur",
+        "#BusinessUrgency",
+        "#AIForBusiness",
+        "#CompetitiveEdge",
+        "#TakeAction"
+      ]
+    },
+    {
+      "day": 29,
+      "pillar": "Claude Code Explained",
+      "title": "Claude Code Just Automated My Entire Invoicing Process",
+      "hook": "I used to spend 3 hours a week on invoices. Now I spend 3 minutes.",
+      "key_points": [
+        "I told Claude Code: 'Build me a script that reads my time tracking sheet and automatically creates and emails invoices to each client'",
+        "It built it in 20 minutes \u2014 complete with PDF invoices and a personalized email for each client",
+        "I run it every Friday. It takes 3 clicks and 3 minutes.",
+        "I've reclaimed 12+ hours per month that I now spend on income-generating work"
+      ],
+      "cta": "Drop 'INVOICE' in comments \u2014 I'll send you the exact prompt I used",
+      "type": "carousel",
+      "slides": 5,
+      "hashtags": [
+        "#ClaudeCode",
+        "#InvoiceAutomation",
+        "#BusinessAutomation",
+        "#TimeIsMoneyHoney",
+        "#SmallBusiness",
+        "#PassiveCloneSystems",
+        "#Freelancer",
+        "#BusinessHack",
+        "#AITools",
+        "#WorkSmarter",
+        "#FinancialFreedom",
+        "#AIAutomation"
+      ]
+    },
+    {
+      "day": 30,
+      "pillar": "Passive Clone Systems Services",
+      "title": "30 Days of AI Education \u2014 Here's What We Can Build For You",
+      "hook": "You've seen what AI can do. Now let's put it to work for YOUR business.",
+      "key_points": [
+        "AI Receptionists that never miss a lead \u2014 even at 2am",
+        "Automation workflows that eliminate your biggest time-wasters",
+        "Claude-powered agents that handle emails, proposals, and follow-ups",
+        "Custom builds designed around your exact business \u2014 not a generic template"
+      ],
+      "cta": "Book your free AI audit \u2014 passiveclonesystems@gmail.com",
+      "type": "carousel",
+      "slides": 6,
+      "hashtags": [
+        "#PassiveCloneSystems",
+        "#AIAgents",
+        "#BusinessAutomation",
+        "#AIConsultant",
+        "#ClaudeAI",
+        "#SmallBusiness",
+        "#aiwithgloria",
+        "#AIReceptionist",
+        "#WorkflowAutomation",
+        "#AIForBusiness",
+        "#BuildWithAI",
+        "#TakeAction"
+      ]
+    }
+  ]
+}
